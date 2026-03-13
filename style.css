@@ -1,0 +1,92 @@
+/* DASAR HALAMAN */
+
+body {
+  margin: 0;
+  padding: 30px;
+  font-family: Arial, sans-serif;
+  background: #baccec;
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+}
+
+h2 {
+  text-align: center;
+  color: #f9f98c;
+  font-size: 42px;
+  font-weight: bold;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+/* FORM */
+
+.form-area {
+  margin-bottom: 20px;
+}
+
+.form-area input {
+  padding: 8px;
+  margin: 5px;
+  border: 1px solid #72b1f9;
+  border-radius: 5px;
+}
+
+/* BUTTON */
+
+button {
+  padding: 8px 14px;
+  border: none;
+  background: #2669cf;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #3e55ee;
+}
+
+/* SEARCH */
+
+#searchInput {
+  padding: 8px;
+  width: 300px;
+  margin-bottom: 15px;
+  border: 1px solid #f8a5c2;
+  border-radius: 5px;
+}
+
+/* TABEL */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+th,
+td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background: #ff69b4;
+  color: white;
+  cursor: pointer;
+}
+
+tr:nth-child(even) {
+  background: #fff0f6;
+}
+
+tr:hover {
+  background: #ffd6e8;
+}

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Data Mahasiswa</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h2>Data Mahasiswa</h2>
+
+      <!-- FORM TAMBAH DATA -->
+      <div class="form-area">
+        <input type="text" id="nama" placeholder="Nama" />
+        <input type="text" id="nim" placeholder="NIM" />
+        <input type="text" id="jurusan" placeholder="Jurusan" />
+        <input type="text" id="ipk" placeholder="IPK" />
+
+        <button onclick="tambahData()">Tambah Data</button>
+      </div>
+
+      <!-- SEARCH -->
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Cari berdasarkan Nama atau NIM..."
+      />
+
+      <!-- TABEL -->
+      <table id="tabelMahasiswa">
+        <thead>
+          <tr>
+            <th onclick="sortTable(0)">Nama</th>
+            <th onclick="sortTable(1)">NIM</th>
+            <th onclick="sortTable(2)">Jurusan</th>
+            <th onclick="sortTable(3)">IPK</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>Najwa</td>
+            <td>123456</td>
+            <td>Teknik Informatika</td>
+            <td>3.9</td>
+            <td><button onclick="hapusData(this)">Hapus</button></td>
+          </tr>
+
+          <tr>
+            <td>Fitra</td>
+            <td>234567</td>
+            <td>Sistem Informasi</td>
+            <td>3.5</td>
+            <td><button onclick="hapusData(this)">Hapus</button></td>
+          </tr>
+
+          <tr>
+            <td>Rafi</td>
+            <td>345678</td>
+            <td>Teknik Elektro</td>
+            <td>3.8</td>
+            <td><button onclick="hapusData(this)">Hapus</button></td>
+          </tr>
+
+          <tr>
+            <td>Zhafran</td>
+            <td>456789</td>
+            <td>Ilmu Komputer</td>
+            <td>3.5</td>
+            <td><button onclick="hapusData(this)">Hapus</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
